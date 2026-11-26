@@ -20,11 +20,15 @@
 <!-- <img src="https://github.com/RenanOliveiraSilva/RenanOliveiraSilva/blob/main/img.png" alt=celebrate width=250 align=right> -->
 <div>
     <div>
-      🎓 Atualmente, estou matriculado na graduação de Sistemas de Informação na Uni-facef, localizada em Franca. Desde sempre, nutri uma paixão pela área de programação. Durante o ensino médio, combinei meus estudos com um curso técnico em Desenvolvimento de Sistemas.
+      🎓 Sou estudante de Sistemas de Informação na Uni-FACEF, em Franca/SP, e tenho formação técnica em Desenvolvimento de Sistemas pela ETEC Pedro Badran. Minha trajetória na área de Tecnologia da Informação começou ainda durante o ensino médio, quando tive meu primeiro contato mais aprofundado com programação e desenvolvimento de sistemas.
     </div>
 <br>
     <div>
-      💻 Atualmente, ocupo o cargo de estagiário no Serviço Autônomo de Água e Esgoto de Ipuã (SAAEI), desempenhando atividades principalmente na área de Tecnologia da Informação (TI). Além disso, também colaboro ocasionalmente com tarefas relacionadas à contabilidade e como auxiliar do Procurador Geral dentro da empresa.
+      💻 Atualmente, atuo como Assistente de Programação e Desenvolvimento no Sicoob 3 Colinas, trabalhando com desenvolvimento de sistemas, tanto no front-end quanto no back-end. No dia a dia, tenho contato com tecnologias como React, TypeScript, NestJS, SQL Server e outras ferramentas voltadas ao desenvolvimento e manutenção de aplicações. Também acompanho as atividades da equipe e participo da organização e condução das demandas.
+    </div>
+<br>
+    <div>
+      🚀 Ao longo da minha trajetória, venho buscando desenvolver não apenas minhas habilidades técnicas, mas também minha comunicação, maturidade profissional e capacidade de trabalhar em equipe. Tenho interesse principalmente em desenvolvimento de sistemas, Banco de Dados e Python, sempre buscando novos desafios e oportunidades para continuar evoluindo profissionalmente.
     </div>
 </div>
 
@@ -34,7 +38,7 @@
 <!-- <img src="https://github.com/RenanOliveiraSilva/RenanOliveiraSilva/blob/main/img.png" alt=celebrate width=250 align=right> -->
 <div>
     <div>
-        Busco integrar-me à área de Tecnologia da Informação, com ênfase em Banco de Dados ou linguagem Python, visando aprimorar minhas competências, absorver conhecimento junto a profissionais experientes e agregar valor a projetos desafiadores.
+        Busco continuar crescendo profissionalmente na área de Tecnologia da Informação, aprimorando meus conhecimentos em desenvolvimento de sistemas, Banco de Dados e Python. Tenho como objetivo assumir novos desafios, aprender com profissionais experientes, contribuir para projetos relevantes e evoluir cada vez mais tanto na parte técnica quanto na liderança e gestão de equipes.
     </div>
 </div>
 
